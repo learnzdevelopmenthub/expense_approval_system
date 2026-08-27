@@ -2,13 +2,6 @@ revolte:
   version: '1.0'
   project: Expense Approval System
   appName: Full Stack
-  config:
-    codeReview:
-      summarize: true
-      suggestFixes: true
-      commentStyle: Balanced
-    testSuite:
-      command: npm run test
   workflow:
     developerWorkflow:
       enabled: true
